@@ -87,6 +87,6 @@
 
  -> Trend analysis
 
- ### SnapShot: ![Dashboard Preview]()
+ ### SnapShot of Summary Dashboard: ![Dashboard Preview](https://github.com/justcode4-collab/Bank-Loan-Risk-Analytics/blob/main/SnapShot%20of%20Summary%20Dashboard.png)
 
-
+ ### SnapShot of Overview Dashboard: ![Dashboard Preview](https://github.com/justcode4-collab/Bank-Loan-Risk-Analytics/blob/main/SnapShot%20of%20Overview%20Dashboard.png)
